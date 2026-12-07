@@ -1,0 +1,7 @@
+{
+  "name": "factura_rd",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
