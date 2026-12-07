@@ -1,2 +1,76 @@
-/* For information on how to create your own theme, please refer to:
-http://ionicframework.com/docs/theming/ */
+:root {
+  --ion-background-color: #F5F4EE;
+  --ion-text-color: #171717;
+  --ion-color-primary: #C8F45D;
+  --ion-font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  background: #F5F4EE;
+  color: #171717;
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.folio-root {
+  width: 100%;
+  height: 100%;
+  overflow-y: auto;
+  background: #F5F4EE;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.folio-loading {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.folio-loading p {
+  font-size: 13px;
+  color: #777970;
+}
+
+.folio-loading svg {
+  color: #789D24;
+}
+
+.module-placeholder {
+  background: #FFFFFF;
+  border-radius: 24px;
+  padding: 40px 20px;
+  margin-top: 25px;
+  text-align: center;
+}
+
+.module-placeholder svg {
+  color: #789D24;
+}
+
+.module-placeholder h2 {
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -0.8px;
+}
+
+.module-placeholder p {
+  font-size: 13px;
+  color: #777970;
+  line-height: 1.6;
+}

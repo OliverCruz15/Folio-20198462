@@ -35,3 +35,25 @@ yarn-error.log*
 /playwright-report/
 /blob-report/
 /playwright/.cache/
+
+# Android
+android/.gradle/
+android/.idea/
+android/local.properties
+android/**/build/
+android/app/src/main/assets/public/
+
+# APK y archivos de firma
+*.apk
+*.aab
+*.jks
+*.keystore
+key.properties
+
+# Variables privadas
+.env
+.env.*
+!.env.example
+
+# Archivos temporales
+*.log

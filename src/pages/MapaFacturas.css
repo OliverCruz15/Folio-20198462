@@ -1,0 +1,54 @@
+.mapa-resumen {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  background: #171717;
+  color: #C8F45D;
+  padding: 22px;
+  border-radius: 20px;
+  margin-bottom: 16px;
+}
+
+.mapa-resumen strong {
+  display: block;
+  color: white;
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.mapa-resumen small {
+  font-size: 11px;
+}
+
+.folio-map {
+  height: 430px;
+  width: 100%;
+  border-radius: 22px;
+  overflow: hidden;
+  background: #E5E5DC;
+  z-index: 1;
+}
+
+.folio-map-pin {
+  width: 34px;
+  height: 34px;
+  border: 3px solid white;
+  border-radius: 50% 50% 50% 0;
+  background: #171717;
+  color: #C8F45D;
+  display: grid;
+  place-items: center;
+  font-size: 18px;
+  font-weight: 800;
+  box-shadow: 0 3px 10px #00000040;
+}
+
+.mapa-nota {
+  background: white;
+  padding: 20px;
+  border-radius: 18px;
+  font-size: 12px;
+  color: #777970;
+  line-height: 1.7;
+  margin-top: 16px;
+}

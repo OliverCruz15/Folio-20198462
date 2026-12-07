@@ -1,0 +1,246 @@
+.factura-section {
+  background: white;
+  border-radius: 23px;
+  padding: 22px 18px;
+  margin-bottom: 16px;
+}
+
+.factura-step {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  color: #777970;
+}
+
+.factura-section h2 {
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: -0.8px;
+  margin: 10px 0 20px;
+}
+
+.factura-types {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.factura-types button {
+  border: 1px solid #DFE0D7;
+  background: #F5F4EE;
+  color: #171717;
+  border-radius: 16px;
+  padding: 18px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  text-align: left;
+}
+
+.factura-types button strong {
+  display: block;
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  margin-bottom: 8px;
+}
+
+.factura-types button.selected {
+  background: #C8F45D;
+  border-color: #C8F45D;
+}
+
+.factura-label {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.factura-label select,
+.factura-add input {
+  background: #F5F4EE;
+  color: #171717;
+  border: 1px solid #DFE0D7;
+  border-radius: 12px;
+  height: 52px;
+  padding: 0 12px;
+  font-family: inherit;
+  font-size: 13px;
+  width: 100%;
+  min-width: 0;
+}
+
+.factura-add {
+  display: grid;
+  grid-template-columns: 85px 1fr;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.factura-add button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  background: #171717;
+  color: #C8F45D;
+  border: none;
+  border-radius: 12px;
+  font-weight: 700;
+}
+
+.factura-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 15px 0;
+  border-bottom: 1px solid #E9E9E3;
+}
+
+.factura-item strong {
+  font-size: 13px;
+  display: block;
+}
+
+.factura-item small {
+  display: block;
+  font-size: 11px;
+  color: #777970;
+  margin-top: 7px;
+}
+
+.factura-item button {
+  background: #FDE8E7;
+  color: #B83A3A;
+  border: none;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.factura-full {
+  width: 100%;
+  margin-top: 12px;
+}
+
+.factura-totales {
+  background: #171717;
+  color: white;
+  border-radius: 19px;
+  padding: 22px;
+  margin-top: 16px;
+}
+
+.factura-totales > div {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  margin-bottom: 13px;
+}
+
+.factura-totales hr {
+  border: none;
+  border-top: 1px dashed #555;
+  margin: 20px 0;
+}
+
+.factura-totales small {
+  display: block;
+  color: #C8F45D;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
+
+.factura-totales strong {
+  display: block;
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  margin-top: 9px;
+}
+
+.factura-totales p {
+  font-size: 11px;
+  line-height: 1.6;
+  color: #C8F45D;
+}
+
+.gps-confirmado {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #E7F2D5;
+  color: #3F5E22;
+  padding: 15px;
+  border-radius: 12px;
+  margin-top: 15px;
+}
+
+.gps-confirmado strong {
+  display: block;
+  font-size: 12px;
+}
+
+.gps-confirmado small {
+  display: block;
+  font-size: 11px;
+  margin-top: 5px;
+}
+
+.factura-disclaimer {
+  text-align: center;
+  font-size: 10px;
+  color: #777970;
+  line-height: 1.6;
+}
+
+.factura-resultado {
+  background: #171717;
+  color: white;
+  border-radius: 25px;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+.factura-resultado > svg {
+  color: #C8F45D;
+  margin-bottom: 20px;
+}
+
+.factura-resultado > small {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  color: #BDBDBD;
+}
+
+.factura-resultado h2 {
+  font-size: 24px;
+  font-weight: 800;
+  overflow-wrap: anywhere;
+}
+
+.factura-estado {
+  background: #C8F45D;
+  color: #171717;
+  padding: 10px 15px;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 800;
+  display: inline-block;
+}
+
+.factura-resultado > strong {
+  display: block;
+  font-size: 34px;
+  font-weight: 800;
+  margin-top: 25px;
+}
+
+.factura-resultado p {
+  font-size: 12px;
+  line-height: 1.7;
+  color: #BDBDBD;
+}
